@@ -4,10 +4,14 @@ from .models import *
 class UserSerializer(serializers.ModelSerializer):
     class Meta:
         model = User
-        fields = "`__all__"
+        fields = "__all__"
 
 class UserProfileSerializer(serializers.ModelSerializer):
     class Meta:
         model = UserProfile
         fields = "__all__"
 
+class WeightentrySerializer(serializers.ModelSerializer):
+    class Meta:
+        model = WieghtEntry
+        fields = "__all__"
